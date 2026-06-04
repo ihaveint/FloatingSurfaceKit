@@ -13,4 +13,4 @@ It currently includes:
 - `NSWindow.focusFirstEditableText(...)` and `FirstTextFieldFocusBridge` for focusing the first editable `NSTextField` or `NSTextView` after SwiftUI content attaches to an `NSPanel`.
 - `VisualEffect`, a thin `NSVisualEffectView` wrapper.
 
-The package is deliberately not tied to Lookout, agents, or AI. It is meant for palettes, HUDs, popovers, compact tool panels, desktop companions, and other floating macOS UI.
+The package is deliberately app-agnostic. It is meant for palettes, HUDs (heads-up displays), popovers, compact tool panels, desktop companions, and other floating macOS UI.
